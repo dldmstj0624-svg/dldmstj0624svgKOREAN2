@@ -1,2 +1,6 @@
 streamlit
+imagehash
+scikit-image
+numpy
 pandas
+pillow
